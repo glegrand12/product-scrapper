@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --color-marine: #1E2A38;
+  --color-sauge: #A3B18A;
+  --color-lin: #EAE3D2;
+  --color-blanc: #F9F9F7;
+  --color-graphite: #3B3B3B;
+
+  --background: 0 0% 100%;
+  --foreground: 0 0% 23%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 23%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 23%;
+  --primary: 206 36% 17%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 87 22% 64%;
+  --secondary-foreground: 0 0% 23%;
+  --muted: 45 28% 90%;
+  --muted-foreground: 0 0% 46%;
+  --accent: 45 28% 90%;
+  --accent-foreground: 0 0% 23%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 90%;
+  --input: 0 0% 90%;
+  --ring: 206 36% 17%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 0 0% 23%;
+  --foreground: 0 0% 98%;
+  --card: 0 0% 23%;
+  --card-foreground: 0 0% 98%;
+  --popover: 0 0% 23%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 87 22% 64%;
+  --primary-foreground: 0 0% 23%;
+  --secondary: 206 36% 17%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 0 0% 33%;
+  --muted-foreground: 0 0% 63%;
+  --accent: 0 0% 33%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 33%;
+  --input: 0 0% 33%;
+  --ring: 87 22% 64%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
